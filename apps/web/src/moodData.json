@@ -1,0 +1,91 @@
+[
+  {
+  "scene": "career",
+  "category": "happy",
+  "keywords": [
+    "工作",  "毕业", "努力", "奋斗",
+     "交付", "客户"
+  ],
+  "content": [
+    {
+      "text": "在一次次努力中，我慢慢靠近了想成为的自己",
+      "img": "/workplace-1.jpg"
+    },
+    {
+      "text": "虽然辛苦，但每一步都算数",
+      "img": "/workplace-6.jpg"
+    }
+  ]
+},
+
+{
+  "scene": "career",
+  "category": "sad",
+  "keywords": [
+    "压力", "累", "焦虑", "加班", "委屈",
+    "工作", "客户", "交付", "论文"
+  ],
+  "content": [
+    {
+      "text": "不是我不够努力，只是有点累了",
+      "img": "/career-3.jpg"
+    },
+    {
+      "text": "在深夜的灯光下，我也会怀疑自己",
+      "img": "/workplace-woman-3.jpg"
+    }
+  ]
+},
+{
+  "scene": "parenting",
+  "category": "happy",
+  "keywords": [
+    "幸福", "妈妈", "女儿", "陪伴",
+    "成长", "温暖", "依赖"
+  ],
+  "content": [
+    {
+      "text": "她的笑容，是我一天中最柔软的时刻",
+      "img": "/parenting-1.jpg"
+    },
+    {
+      "text": "在陪伴她长大的过程中，我也在重新长大",
+      "img": "/parenting-2.jpg"
+    }
+  ]
+},
+{
+  "scene": "parenting",
+  "category": "sad",
+  "keywords": [
+    "产后", "压力", "疲惫",
+    "妈妈", "母亲", "女儿", "不安"
+  ],
+  "content": [
+    {
+      "text": "有时候，我也会偷偷怀疑自己是不是个好妈妈",
+      "img": "/parenting-3.jpg"
+    },
+    {
+      "text": "爱很深，但身体真的有点撑不住",
+      "img": "/parenting-7.jpg"
+    }
+  ]
+},
+{
+  "scene": "general",
+  "category": "fallback",
+  "keywords": ["default"], 
+  "content": [
+    {
+      "text": "生活总有些回声，值得被温柔听见",
+      "img": "/general-1.jpg"
+    },
+    {
+      "text": "此刻的心境，也许只有风知道",
+      "img": "/general-2.jpg"
+    }
+  ]
+}
+
+]
